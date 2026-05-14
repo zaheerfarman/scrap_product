@@ -61,7 +61,7 @@ In compliance, the system handles:
 
 1. **Clone the repo:**
    ```bash
-   git clone <your-repository-link>
+   git clone https://github.com/zaheerfarman/scrap_product.git
    cd funsol
    ```
 
